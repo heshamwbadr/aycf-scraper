@@ -1,0 +1,14 @@
+{
+  "name": "aycf-scraper",
+  "version": "1.0.0",
+  "description": "Real-time AYCF route scraper using Playwright",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "playwright": "^1.44.0",
+    "dotenv": "^16.3.1"
+  }
+}
